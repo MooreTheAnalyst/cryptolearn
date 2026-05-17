@@ -10,11 +10,11 @@ This is an early-stage MVP (40% complete). Contributions welcome.
 
 ## Features
 
-- 🏠 **Landing page** — hero, features, how-it-works, missions preview
-- 🎯 **Missions system** — complete missions to earn XP, backed by SQLite
-- 📚 **Learn dashboard** — read lessons, track progress, level up
-- ℹ️ **About page** — project mission, values, Stellar alignment, roadmap
-- 🗄️ **Lightweight backend** — Next.js API routes + SQLite (no external services)
+-  **Landing page** — hero, features, how-it-works, missions preview
+-  **Missions system** — complete missions to earn XP, backed by SQLite
+-  **Learn dashboard** — read lessons, track progress, level up
+-  **About page** — project mission, values, Stellar alignment, roadmap
+-  **Lightweight backend** — Next.js API routes + SQLite (no external services)
 
 ## Tech Stack
 
